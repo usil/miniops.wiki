@@ -1,3 +1,14 @@
+# Windows asp classic web
+
+A simple  yaml to clone a github repository with asp classic code and deploy it into the IIS.
+
+Tested on:
+
+- Windows 10
+- Windows Server 2012
+
+**Yaml file**
+
 ```
 parameters:
   iisSiteName : demo1
